@@ -12,4 +12,4 @@ function Tank({ photo, name, type, country, era, year, rating }) {
     );
 }
 
-export default Tank;
+export default Tank
