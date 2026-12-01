@@ -1,6 +1,7 @@
 import Tank from "./Tank.jsx";
-import './App.css'
-import tankCat from "./assets/Tank Cat.png"
+import "bootstrap/dist/css/bootstrap.min.css";
+import './App.css';
+import tankCat from "./assets/Tank Cat.png";
 
 function App() {
   return (
@@ -16,4 +17,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
