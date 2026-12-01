@@ -54,6 +54,15 @@ function App() {
 
   return (
     <>
+      <div className="button-group d-flex justify-content-center mt-5 gap-3" style={{ flexWrap: "wrap" }}>
+        <button onClick={() => setTypeFilter("All")}>All</button>
+        <button onClick={() => setTypeFilter("Light Tank")}>Light Tanks</button>
+        <button onClick={() => setTypeFilter("Medium Tank")}>Medium Tanks</button>
+        <button onClick={() => setTypeFilter("Heavy Tank")}>Heavy Tanks</button>
+        <button onClick={() => setTypeFilter("Main Battle Tank")}>Main Battle Tanks</button>
+      </div>
+      <p className="m-4">{displayTanks.length === 1 ? "1 tank found." : displayTanks.length > 1 ? `${displayTanks.length} tanks found.` : "0 tank found."}</p>
+
       <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 d-flex justify-content-center">
         {displayTanks.map((tank) => (
           <div className="col" key={tank.id}>
@@ -69,15 +78,6 @@ function App() {
           </div>
         ))}
       </div>
-      <div className="button-group d-flex justify-content-center mt-5 gap-3" style={{ flexWrap: "wrap" }}>
-        <button onClick={() => setTypeFilter("All")}>All</button>
-        <button onClick={() => setTypeFilter("Light Tank")}>Light Tanks</button>
-        <button onClick={() => setTypeFilter("Medium Tank")}>Medium Tanks</button>
-        <button onClick={() => setTypeFilter("Heavy Tank")}>Heavy Tanks</button>
-        <button onClick={() => setTypeFilter("Main Battle Tank")}>Main Battle Tanks</button>
-      </div>
-      <p className="m-4">{displayTanks.length === 1 ? "1 tank found." : displayTanks.length > 1 ? `${displayTanks.length} tanks found.` : "0 tank found."}</p>
-
 
     </>
   );
