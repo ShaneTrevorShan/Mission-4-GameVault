@@ -21,8 +21,33 @@ body {
     position: absolute;
     inset: 0;
     background: url("/public/Camo Photo Background.png") center / cover no-repeat;
-    opacity: 0.7;
+    opacity: 0.65;
     z-index: -1;
+}
+
+.tank-photo-frame {
+    min-height: auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tank-card h2 {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-weight: bold;
+    font-size: 1.65rem;
+    margin: 1rem auto 0;
+}
+
+.tank-card h3 {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 1.4rem;
+}
+
+.tank-card p {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 1rem;
 }
 
 button {
