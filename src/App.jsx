@@ -2,7 +2,6 @@ import { useState } from "react";
 import Tank from "./Tank.jsx";
 import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css';
-import AddTank from "./AddTank.jsx";
 import tankData from "./TanksData.js";
 
 function App() {
@@ -24,9 +23,7 @@ function App() {
 
   return (
     <>
-      <div className="d-flex justify-content-start">
-        <AddTank onAddTank={formAddTank} />
-      </div>
+
       <div className="button-group d-flex justify-content-center mt-5 gap-3" style={{ flexWrap: "wrap" }}>
         <button onClick={() => setTypeFilter("All")}>All</button>
         <button onClick={() => setTypeFilter("Light Tank")}>Light Tanks</button>
@@ -34,7 +31,7 @@ function App() {
         <button onClick={() => setTypeFilter("Heavy Tank")}>Heavy Tanks</button>
         <button onClick={() => setTypeFilter("Main Battle Tank")}>Main Battle Tanks</button>
       </div>
-      <p className="result d-flex justify-content-center mt-4 mb-0 mx-1" style={{ fontSize: "2.5rem", fontWeight: "bolder" }}>
+      <p className="result d-flex justify-content-center mt-4 mb-0 mx-1" style={{ fontSize: "2.25rem", fontWeight: "bolder" }}>
         {displayTanks.length === 1 ? "1 tank in the Vault:" : displayTanks.length > 1 ? `${displayTanks.length} tanks in the Vault:` : "-Nothing in the Vault-"}
       </p>
       <hr className="divider" />
