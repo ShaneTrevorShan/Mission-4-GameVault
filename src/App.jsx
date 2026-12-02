@@ -2,42 +2,8 @@ import { useState } from "react";
 import Tank from "./Tank.jsx";
 import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css';
-import CharSaintChamond from "./assets/Tanks/Light Tanks/Char Saint-Chamond.png";
-import Panther from "./assets/Tanks/Medium Tanks/Panther.png";
-import KV1 from "./assets/Tanks/Heavy Tanks/KV-1.png";
-
-const tankData = [
-  {
-    id: "LT1",
-    photo: CharSaintChamond,
-    name: "Char Saint-Chamond",
-    type: "Light Tank",
-    country: "France",
-    era: "WW1",
-    year: 1917,
-    rating: 3,
-  },
-  {
-    id: "MT1",
-    photo: Panther,
-    name: "Panther",
-    type: "Medium Tank",
-    country: "Germany",
-    era: "WW2",
-    year: 1943,
-    rating: 5,
-  },
-  {
-    id: "HT1",
-    photo: KV1,
-    name: "KV-1",
-    type: "Heavy Tank",
-    country: "Soviet Union",
-    era: "WW2",
-    year: 1939,
-    rating: 4,
-  },
-]
+import AddTank from "./AddTank.jsx";
+import tankData from "./TanksData.js";
 
 function App() {
   const [tanks, setTanks] = useState(tankData);
@@ -52,8 +18,15 @@ function App() {
   //? <p>This tank is no where to be found!</p>
   //: ()
 
+  function formAddTank(newTank) {
+    setTanks((currentTanks) => [...currentTanks, newTank]);
+  }
+
   return (
     <>
+      <div className="d-flex justify-content-start">
+        <AddTank onAddTank={formAddTank} />
+      </div>
       <div className="button-group d-flex justify-content-center mt-5 gap-3" style={{ flexWrap: "wrap" }}>
         <button onClick={() => setTypeFilter("All")}>All</button>
         <button onClick={() => setTypeFilter("Light Tank")}>Light Tanks</button>
@@ -61,8 +34,10 @@ function App() {
         <button onClick={() => setTypeFilter("Heavy Tank")}>Heavy Tanks</button>
         <button onClick={() => setTypeFilter("Main Battle Tank")}>Main Battle Tanks</button>
       </div>
-      <p className="m-4">{displayTanks.length === 1 ? "1 tank found." : displayTanks.length > 1 ? `${displayTanks.length} tanks found.` : "0 tank found."}</p>
-
+      <p className="result d-flex justify-content-center mt-4 mb-0 mx-1" style={{ fontSize: "2.5rem", fontWeight: "bolder" }}>
+        {displayTanks.length === 1 ? "1 tank in the Vault:" : displayTanks.length > 1 ? `${displayTanks.length} tanks in the Vault:` : "-Nothing in the Vault-"}
+      </p>
+      <hr className="divider" />
       <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 d-flex justify-content-center">
         {displayTanks.map((tank) => (
           <div className="col" key={tank.id}>
