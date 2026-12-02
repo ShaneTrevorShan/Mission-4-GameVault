@@ -8,18 +8,6 @@ function App() {
   const [tanks, setTanks] = useState(tankData);
   const [typeFilter, setTypeFilter] = useState("All");
   const displayTanks = typeFilter === "All" ? tanks : tanks.filter((tank) => (tank.type === typeFilter));
-  //const [searchTerm, setSearchTerm] = useState("All");
-  //const filteredTanks = tanks.filter((tank) => {
-  //return tank.name.toLowerCase().includes(searchTerm.toLowerCase());
-  //});
-
-  //const result = filteredTanks.length === 0
-  //? <p>This tank is no where to be found!</p>
-  //: ()
-
-  function formAddTank(newTank) {
-    setTanks((currentTanks) => [...currentTanks, newTank]);
-  }
 
   return (
     <>
