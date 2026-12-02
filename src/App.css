@@ -37,18 +37,19 @@ body {
 .tank-card h2 {
     font-family: "Comic Sans MS", cursive, sans-serif;
     font-weight: bold;
-    font-size: 1.65rem;
+    font-size: 1.2rem;
     margin: 1rem auto 0;
+    padding: 0 0.2rem 0;
 }
 
 .tank-card h3 {
     font-family: "Comic Sans MS", cursive, sans-serif;
-    font-size: 1.4rem;
+    font-size: 1rem;
 }
 
 .tank-card p {
     font-family: "Comic Sans MS", cursive, sans-serif;
-    font-size: 1rem;
+    font-size: 0.85rem;
 }
 
 button {
