@@ -1,15 +1,17 @@
 import { useState } from "react";
 
-function AddTank() {
+function AddTank({ onAddTank }) {
     const [rating, setRating] = useState(0);
 
-    function handleSubmit(event) {
+    function formSubmit(event) {
         event.preventDefault();
         const formData = new FormData(event.currentTarget);
+
+
     }
 
     return (
-        <form onSubmit={handleSubmit}>
+        <form onSubmit={formSubmit}>
             <h1>Add a new tank!</h1>
             <label htmlFor="tank-name">Name: </label>
             <input id="tank-name" name="tankName" type="text" placeholder="Tank Name" />
