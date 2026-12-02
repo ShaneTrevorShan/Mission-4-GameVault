@@ -58,3 +58,10 @@ button {
     padding: 5px;
     border-radius: 10rem;
 }
+
+.divider {
+    background-color: olive;
+    height: 4px;
+    margin: 0 2rem 1.25rem;
+    opacity: 1;
+}
