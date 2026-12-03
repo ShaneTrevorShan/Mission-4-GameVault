@@ -3,6 +3,7 @@ import Tank from "./Tank.jsx";
 import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css';
 import tankData from "./TanksData.js";
+import TankCat from "/public/Tank Cat.png";
 
 function App() {
   const [tanks, setTanks] = useState(tankData);
@@ -11,6 +12,10 @@ function App() {
 
   return (
     <>
+      <header className="header mt-3">
+        <img src={TankCat} alt="Tank Cat" />
+        <h1>Tank-O'-Nation</h1>
+      </header>
 
       <div className="button-group d-flex justify-content-center mt-5 gap-3" style={{ flexWrap: "wrap" }}>
         <button onClick={() => setTypeFilter("All")}>All</button>
