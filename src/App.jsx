@@ -43,6 +43,8 @@ function App() {
           </div>
         ))}
       </div>
+      <hr className="divider-footer" />
+      <footer className="footer">Source and credits to {" "}<a href="https://tanks-encyclopedia.com" target="_blank" rel="noopener noreferrer">Tanks Encyclopedia</a>.</footer>
 
     </>
   );
